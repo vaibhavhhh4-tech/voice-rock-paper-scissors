@@ -66,33 +66,33 @@ if __name__ == "__main__":
 
             user = choices[player]
             if(computer == user):
-                speak("It's a draw")
+                speak("It's a draw 🤝")
                 speak("Thanks for playing")
                 break
 
             else:
                 if(computer == -1 and user == 1):
-                    speak("You lose!")
+                    speak("You lose! 😭")
                     break
 
                 elif(computer == -1 and user == 0):
-                    speak("You win!")
+                    speak("You win! 🎉")
                     speak("Thank you for playing")
                     break
                 elif(computer== 1 and user == -1):
-                    speak("you win!")
+                    speak("you win! 🎉")
                     speak("Thank you for playing")      
                     break
                 elif(computer== 1 and user == 0):
-                    speak("you lose!")
+                    speak("you lose!😭")
                     speak("Thank you for playing")
                     break
                 elif(computer== 0 and user==1):
-                    speak("You win!")
+                    speak("You win! 🎉")
                     speak("Thank you for playing")
                     break
                 elif(computer == 0 and user == -1):
-                    speak("You lose!") 
+                    speak("You lose! 😭") 
                     speak("Thank you for playing")
                     break
         except sr.WaitTimeoutError:
